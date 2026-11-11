@@ -1,0 +1,255 @@
+{
+  "name": "This Is Nirvana",
+  "tracks": [
+    {
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 301000
+    },
+    {
+      "title": "Heart-Shaped Box",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 281000
+    },
+    {
+      "title": "About A Girl",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 168000
+    },
+    {
+      "title": "The Man Who Sold The World",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 261000,
+      "apple_id": "1440892680"
+    },
+    {
+      "title": "Come As You Are",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 218000
+    },
+    {
+      "title": "All Apologies",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 233000
+    },
+    {
+      "title": "Rape Me",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 170000
+    },
+    {
+      "title": "You Know You're Right",
+      "artist": "Nirvana",
+      "album": "Nirvana",
+      "durationMs": 217000
+    },
+    {
+      "title": "Lithium",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 257000
+    },
+    {
+      "title": "Dumb",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 151000
+    },
+    {
+      "title": "Lake Of Fire",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 175000,
+      "apple_id": "1440893065"
+    },
+    {
+      "title": "Love Buzz",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 215000
+    },
+    {
+      "title": "In Bloom",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 255000
+    },
+    {
+      "title": "Aneurysm",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 275000
+    },
+    {
+      "title": "Where Did You Sleep Last Night",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 306000,
+      "apple_id": "1440893075"
+    },
+    {
+      "title": "Serve The Servants",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 217000
+    },
+    {
+      "title": "Something In The Way",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 232000
+    },
+    {
+      "title": "Sliver",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 136000
+    },
+    {
+      "title": "Oh Me",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 206000,
+      "apple_id": "1440893061"
+    },
+    {
+      "title": "Blew",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 174000
+    },
+    {
+      "title": "Drain You",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 223000
+    },
+    {
+      "title": "Marigold",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 154000
+    },
+    {
+      "title": "Plateau",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 218000,
+      "apple_id": "1440893056"
+    },
+    {
+      "title": "School",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 162000
+    },
+    {
+      "title": "Very Ape",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 115000
+    },
+    {
+      "title": "Molly's Lips",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 114000,
+      "apple_id": "1434917076"
+    },
+    {
+      "title": "Jesus Doesn't Want Me For A Sunbeam",
+      "artist": "Nirvana",
+      "album": "MTV Unplugged In New York",
+      "durationMs": 277000,
+      "apple_id": "1440892673"
+    },
+    {
+      "title": "Negative Creep",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 175000
+    },
+    {
+      "title": "Pennyroyal Tea",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 218000
+    },
+    {
+      "title": "Dive",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 235000
+    },
+    {
+      "title": "I Hate Myself And Want To Die",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 179000
+    },
+    {
+      "title": "Floyd The Barber",
+      "artist": "Nirvana",
+      "album": "Bleach",
+      "durationMs": 138000
+    },
+    {
+      "title": "Frances Farmer Will Have Her Revenge On Seattle",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 250000
+    },
+    {
+      "title": "Been A Son",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 115000,
+      "apple_id": "1434917071"
+    },
+    {
+      "title": "Sappy",
+      "artist": "Nirvana",
+      "album": "With The Lights Out",
+      "durationMs": 205000
+    },
+    {
+      "title": "Even In His Youth",
+      "artist": "Nirvana",
+      "album": "Nevermind",
+      "durationMs": 182000,
+      "apple_id": "1586895635"
+    },
+    {
+      "title": "Moist Vagina",
+      "artist": "Nirvana",
+      "album": "In Utero",
+      "durationMs": 213000,
+      "apple_id": "1440876924"
+    },
+    {
+      "title": "Downer",
+      "artist": "Nirvana",
+      "album": "Incesticide",
+      "durationMs": 103000
+    },
+    {
+      "title": "Verse Chorus Verse",
+      "artist": "Nirvana",
+      "album": "With The Lights Out",
+      "durationMs": 196000
+    },
+    {
+      "title": "Old Age",
+      "artist": "Nirvana",
+      "album": "With The Lights Out",
+      "durationMs": 259000
+    }
+  ]
+}
