@@ -1,7 +1,7 @@
 ---
 name: create-apple-playlist
 description: Use this skill to create an Apple Music playlist from a hand-supplied song list — typically transcribed from Spotify screenshots, a "This Is <Artist>" playlist, a screenshot/photo of a tracklist, or any list of "Title - Artist" songs the user pastes. Trigger on phrases like "create this playlist on apple music", "recreate this on apple", "make an apple music playlist from these songs", or when the user drops playlist screenshots and asks to build it. Builds a JSON track list and runs `tapeit create` to match and push the playlist into the user's Apple Music library.
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Create an Apple Music playlist from a song list
@@ -63,6 +63,26 @@ Read the match summary. Aim for ~100% matched. If any tracks are `unmatched` or 
 `low` count is high, fix those titles in the JSON (re-check spelling, drop suffixes,
 try the album single name) and re-run the dry-run. The command can take ~20-40s for
 50 tracks — run it in the background and wait for completion rather than polling.
+
+### Step 3b — Pin the stubborn ones by `apple_id`
+Tracks that stay `low` are usually a specific version: live cuts, BBC sessions,
+B-sides, remixes. The catalog title carries a suffix like `(Live Acoustic)` that
+the stripped title can't match well, so the score stays low even when the pick is
+right (adding `album` or `durationMs` does not lift it). Pin those to the exact
+catalog song instead:
+
+1. Look up candidates via the iTunes Search API and pick the row whose album and
+   duration match the screenshot:
+   ```bash
+   curl -s -G https://itunes.apple.com/search \
+     --data-urlencode "term=<Artist> <Title>" -d entity=song -d limit=10 \
+     | python3 -c 'import json,sys
+   for r in json.load(sys.stdin)["results"]:
+       print(r["trackId"], "|", r["trackName"], "|", r["collectionName"], "|", r["trackTimeMillis"]//1000)'
+   ```
+2. Add the `trackId` to that track in the JSON as `"apple_id": "<trackId>"`.
+3. Re-run the dry-run. Pinned tracks skip search and count as exact; the summary
+   shows `(of which N pinned by apple_id)`.
 
 ### Step 4 — Create the playlist
 Once the dry-run looks good:
